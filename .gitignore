@@ -1,0 +1,13 @@
+.DS_Store
+.python-version
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+__pycache__/
+*.py[cod]
+
+# Runtime state, model weights, temporary media, transcripts, and logs
+data/
+logs/
+run/
